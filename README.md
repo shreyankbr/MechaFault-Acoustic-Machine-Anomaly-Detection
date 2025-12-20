@@ -13,11 +13,20 @@
 Try the deployed model on Hugging Face Spaces:
 **[🔗 Launch MechaFault Space](https://huggingface.co/spaces/shreyankbr/MechaFault)**
 
+![MechaFault Workflow GIF](assets/demo.gif)
+
+*Watch MechaFault analyze industrial audio to detect machinery failures in real-time.*
+
 ---
 
 ## 🧠 Architecture Overview
 
 I designed the "DualBranchModel" to capture the complete acoustic signature of industrial equipment:
+
+### Input Visualization: Multi-Resolution Spectrograms
+![Spectrogram Analysis](assets/spectrogram.png)
+
+*Figure: Visualizing the spectral irregularities. The model uses these frequency patterns alongside raw waveforms to isolate mechanical faults.*
 
 1. **Spectrogram Branch (Frequency):** Utilizes **EfficientNet-B0** to process an **8-channel Multi-Resolution Mel-Spectrogram**. By stacking spectrograms with varying FFT window sizes and hop lengths, the model identifies spectral irregularities across different frequency resolutions.
 2. **Waveform Branch (Temporal):** Employs a **1D-Convolutional Neural Network (CNN)** to extract features directly from the raw audio signal, capturing percussive or rhythmic anomalies that may be lost in the frequency domain.
@@ -79,6 +88,13 @@ Since mechanical failures are rare events, the dataset was highly imbalanced. I 
 ## 📊 Performance Benchmarks
 
 The system was validated on the **MIMII Dataset**, achieving high precision even in high-noise environments:
+
+### 📈 Receiver Operating Characteristic (ROC) Curve
+The model demonstrates exceptional discrimination ability on the validation set and strong robustness on unseen datasets.
+
+<p align="center">
+  <img src="assets/roc.png" width="60%" alt="ROC Curves per Machine Type">
+</p>
 
 | Machine Type | AUC | F1-Score |
 | --- | --- | --- |
