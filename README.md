@@ -1,5 +1,11 @@
 # MechaFault - Acoustic Machine Anomaly Detection System
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat\&logo=PyTorch\&logoColor=white)](https://pytorch.org/)
+[![Gradio](https://img.shields.io/badge/Gradio-%23FF6F00.svg?style=flat\&logo=gradio\&logoColor=white)](https://www.gradio.app/)
+[![Hugging Face Spaces](https://img.shields.io/badge/HuggingFace-Spaces-yellow)](https://huggingface.co/spaces)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 **MechaFault** is an advanced acoustic monitoring framework designed to identify mechanical anomalies in industrial machinery. It employs a **Dual-Branch Neural Network architecture** that processes both multi-resolution spectrograms and raw temporal waveforms to detect subtle sound irregularities indicative of equipment failure.
 
 ## 🚀 Live Demo
