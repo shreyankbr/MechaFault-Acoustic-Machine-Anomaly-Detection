@@ -75,7 +75,7 @@ Since mechanical failures are rare events, the dataset was highly imbalanced. I 
 The system was validated on the **MIMII Dataset**, achieving high precision even in high-noise environments:
 
 | Machine Type | AUC | F1-Score |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **Slider** | **0.999** | **0.991** |
 | **Pump** | **0.996** | **0.985** |
 | **Fan** | **0.993** | **0.924** |
