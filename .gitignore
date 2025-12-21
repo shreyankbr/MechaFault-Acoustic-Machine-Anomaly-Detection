@@ -1,0 +1,93 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.env
+.envrc
+
+# =========================
+# Jupyter / experiments
+# =========================
+*.ipynb
+.ipynb_checkpoints/
+notebooks/
+
+# =========================
+# Model artifacts / logs
+# =========================
+*.pth
+working/
+logs/
+log.txt
+
+# =========================
+# Data (do NOT commit datasets)
+# =========================
+dataset/
+data/
+testing/
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Test / coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# IDE / tooling
+# =========================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# =========================
+# Type checkers / linters
+# =========================
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# =========================
+# Misc
+# =========================
+__pypackages__/
+.cursorignore
+.cursorindexingignore

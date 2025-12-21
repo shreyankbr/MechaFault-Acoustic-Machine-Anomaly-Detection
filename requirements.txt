@@ -1,0 +1,12 @@
+torch
+torchaudio
+timm
+gradio
+numpy
+pandas
+matplotlib
+Pillow
+librosa
+plotly
+scikit-learn
+scipy
